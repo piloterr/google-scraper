@@ -114,6 +114,7 @@ type GoogleImages = {
     domain?: string;
     source?: string;
     position?: number;
+    thumbnail?: string;
     image_width?: number;
     image_height?: number;
   }[];
@@ -166,6 +167,7 @@ Example response from the API reference, abridged — real values depend on the 
       "domain": "www.dreamstime.com",
       "source": "Dreamstime.com",
       "position": 1,
+      "thumbnail": "https://thumbs.dreamstime.com/b/stunning-mountain-landscape-crystal-clear-flowing-stream-breathtaking-photo-realistic-scene-majestic-lush…",
       "image_width": 800,
       "image_height": 449
     },
@@ -176,6 +178,7 @@ Example response from the API reference, abridged — real values depend on the 
       "domain": "www.pexels.com",
       "source": "Pexels",
       "position": 2,
+      "thumbnail": "https://images.stockcake.com/public/8/8/9/889c1161-ac90-403a-b63f-23d708e67520_large/sunset-mountain-landscape-stockcake.jpg",
       "image_width": 728,
       "image_height": 408
     }
@@ -201,6 +204,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `images[].domain` | string |  |
 | `images[].source` | string |  |
 | `images[].position` | integer |  |
+| `images[].thumbnail` | string |  |
 | `images[].image_width` | integer |  |
 | `images[].image_height` | integer |  |
 | `search_parameters` | object |  |
