@@ -635,7 +635,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `pagination.current` | integer |  |
 | `pagination.other_pages` | integer[] |  |
 | `pagination.has_next_page` | boolean |  |
-| `knowledge_graph` | object |  |
+| `knowledge_graph` | null |  |
 | `organic_results[]` | object[] |  |
 | `organic_results[].link` | string |  |
 | `organic_results[].title` | string |  |
@@ -651,9 +651,9 @@ Example response from the API reference, abridged — real values depend on the 
 | `search_parameters.q` | string |  |
 | `search_parameters.gl` | string |  |
 | `search_parameters.hl` | string |  |
-| `search_parameters.tbs` | object |  |
+| `search_parameters.tbs` | null |  |
 | `search_parameters.page` | integer |  |
-| `search_parameters.uule` | object |  |
+| `search_parameters.uule` | null |  |
 | `search_parameters.engine` | string |  |
 
 ## Google AI Mode API
@@ -1104,9 +1104,9 @@ Example response from the API reference, abridged — real values depend on the 
 | `search_parameters.hl` | string |  |
 | `search_parameters.page` | integer |  |
 | `search_parameters.type` | string |  |
-| `search_parameters.uule` | object |  |
+| `search_parameters.uule` | null |  |
 | `search_parameters.engine` | string |  |
-| `search_parameters.location` | object |  |
+| `search_parameters.location` | null |  |
 
 ## Google Videos API
 
@@ -1285,9 +1285,9 @@ Example response from the API reference, abridged — real values depend on the 
 | `search_parameters.hl` | string |  |
 | `search_parameters.num` | integer |  |
 | `search_parameters.page` | integer |  |
-| `search_parameters.uule` | object |  |
+| `search_parameters.uule` | null |  |
 | `search_parameters.engine` | string |  |
-| `search_parameters.location` | object |  |
+| `search_parameters.location` | null |  |
 
 ## Code examples in other languages
 
