@@ -21,14 +21,14 @@ Use it for SEO rank tracking, SERP monitoring, ad intelligence, market research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Google Images API](#google-images-api) | `/v2/google/images` | 1 | Google Images Scraper API – bringing the power of visual search to your fingertips. |
-| [Google Jobs API](#google-jobs-api) | `/v2/google/jobs` | 1 | Extract job listings from Google Careers for enhanced recruitment and market analysis. |
-| [Google Maps API](#google-maps-api) | `/v2/google/maps` | 3 | Extract comprehensive company data from Google Maps for enhanced business insights. |
-| [Google Search API](#google-search-api) | `/v2/google/search` | 1 | Scrape real-time Google search results with organic listings, knowledge graph, related searches, and advanced filters. |
-| [Google AI Mode API](#google-ai-mode-api) | `/v2/google/search/ai` | 3 | Scrape real-time Google AI Mode answers |
-| [Google Search Autocomplete API](#google-search-autocomplete-api) | `/v2/google/search/autocomplete` | 1 | Retrieve real-time Google Search autocomplete suggestions for any query, with support for language and country localization. |
-| [Google Shopping API](#google-shopping-api) | `/v2/google/shopping` | 1 | Search Google Shopping and retrieve structured product listings with prices, ratings, merchants, and product IDs. |
-| [Google Videos API](#google-videos-api) | `/v2/google/videos` | 1 | Scrape video results from Google Videos search including YouTube, Reddit, and other video platforms, with location and language support. |
+| [Google Images API](#google-images-api) | `/v2/google/images` | 100 | Google Images Scraper API – bringing the power of visual search to your fingertips. |
+| [Google Jobs API](#google-jobs-api) | `/v2/google/jobs` | 100 | Extract job listings from Google Careers for enhanced recruitment and market analysis. |
+| [Google Maps API](#google-maps-api) | `/v2/google/maps` | 300 | Extract comprehensive company data from Google Maps for enhanced business insights. |
+| [Google Search API](#google-search-api) | `/v2/google/search` | 100 | Scrape real-time Google search results with organic listings, knowledge graph, related searches, and advanced filters. |
+| [Google AI Mode API](#google-ai-mode-api) | `/v2/google/search/ai` | 300 | Scrape real-time Google AI Mode answers |
+| [Google Search Autocomplete API](#google-search-autocomplete-api) | `/v2/google/search/autocomplete` | 100 | Retrieve real-time Google Search autocomplete suggestions for any query, with support for language and country localization. |
+| [Google Shopping API](#google-shopping-api) | `/v2/google/shopping` | 100 | Search Google Shopping and retrieve structured product listings with prices, ratings, merchants, and product IDs. |
+| [Google Videos API](#google-videos-api) | `/v2/google/videos` | 100 | Scrape video results from Google Videos search including YouTube, Reddit, and other video platforms, with location and language support. |
 
 ## Table of contents
 
@@ -67,7 +67,7 @@ pip install requests        # Python
 
 Google Images Scraper API – bringing the power of visual search to your fingertips.
 
-`GET | POST https://api.piloterr.com/v2/google/images` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/google/images` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -218,7 +218,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Extract job listings from Google Careers for enhanced recruitment and market analysis.
 
-`GET | POST https://api.piloterr.com/v2/google/jobs` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/google/jobs` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -313,7 +313,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Extract comprehensive company data from Google Maps for enhanced business insights.
 
-`GET | POST https://api.piloterr.com/v2/google/maps` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/google/maps` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -451,7 +451,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Scrape real-time Google search results with organic listings, knowledge graph, related searches, and advanced filters.
 
-`GET | POST https://api.piloterr.com/v2/google/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/google/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -660,7 +660,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Scrape real-time Google AI Mode answers: text_blocks, references, and shopping_results.
 
-`GET | POST https://api.piloterr.com/v2/google/search/ai` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/google/search/ai` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -821,7 +821,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Retrieve real-time Google Search autocomplete suggestions for any query, with support for language and country localization.
 
-`GET | POST https://api.piloterr.com/v2/google/search/autocomplete` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/google/search/autocomplete` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -942,7 +942,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Google Shopping and retrieve structured product listings with prices, ratings, merchants, and product IDs.
 
-`GET | POST https://api.piloterr.com/v2/google/shopping` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/google/shopping` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -1112,7 +1112,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Scrape video results from Google Videos search including YouTube, Reddit, and other video platforms, with location and language support.
 
-`GET | POST https://api.piloterr.com/v2/google/videos` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/google/videos` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -1331,7 +1331,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/google/images` **1**, `/v2/google/jobs` **1**, `/v2/google/maps` **3**, `/v2/google/search` **1**, `/v2/google/search/ai` **3**, `/v2/google/search/autocomplete` **1**, `/v2/google/shopping` **1**, `/v2/google/videos` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/google/images` **100**, `/v2/google/jobs` **100**, `/v2/google/maps` **300**, `/v2/google/search` **100**, `/v2/google/search/ai` **300**, `/v2/google/search/autocomplete` **100**, `/v2/google/shopping` **100**, `/v2/google/videos` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Google API return?
 
